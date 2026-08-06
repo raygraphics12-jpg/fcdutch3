@@ -328,17 +328,17 @@ body{
 </div>
 <script>
 (function(){
-  // 1. Link-ul tău de bază (fără parametri)
-  var baseUrl = 'https://taprkr.com/r/eyJ0IjoiZnJlZWNhc2gtY3BpIiwidGlkIjoiYzI0YWM4MGZiZTViNzkyYjZhNGE4MTQ5YWFlNmQ3ZDgiLCJ0cyI6MTc4NTk2NTgzNzg5Mn0';
+  // 1. Link-ul tău de bază (actualizat cu noul tău link)
+  var baseUrl = 'https://taprkr.com/r/eyJ0IjoiZnJlZWNhc2gtY3BpIiwidGlkIjoiYzI0YWM4MGZiZTViNzkyYjZhNGE4MTQ5YWFlNmQ3ZDgiLCJ0cyI6MTc4NjAwNTk1OTI0NX0';
   var redirectUrl = new URL(baseUrl);
 
-  // 2. Extragem parametrii din URL-ul curent (ex: www.domeniu.com?s2=ASD)
+  // 2. Extragem parametrii din URL-ul curent (ex: www.domeniu.com?s1=TEST)
   var urlParams = new URLSearchParams(window.location.search);
-  var s2Value = urlParams.get('s2');
+  var s1Value = urlParams.get('s1'); // Aici s-a modificat din 's2' în 's1'
 
-  // 3. Dacă parametrul 's2' există, îl adăugăm în link-ul de redirecționare
-  if (s2Value) {
-      redirectUrl.searchParams.set('s1', s2Value);
+  // 3. Dacă parametrul 's1' există, îl adăugăm în link-ul de redirecționare
+  if (s1Value) {
+      redirectUrl.searchParams.set('s1', s1Value);
   }
 
   // 4. Adăugăm mereu parametrul obligatoriu 'feb=1'
